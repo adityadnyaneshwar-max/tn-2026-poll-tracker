@@ -1,11 +1,11 @@
 {
   "metadata": {
     "tracker": "Tamil Nadu 2026 Assembly Poll Tracker",
-    "generatedAt": "2026-12-06T21:42:30.666Z",
-    "lastAttemptAt": "2026-12-06T21:42:30.666Z",
+    "generatedAt": "2026-12-07T03:11:08.551Z",
+    "lastAttemptAt": "2026-12-07T03:11:08.551Z",
     "lastSuccessfulUpdate": "2026-09-26T04:30:26.417Z",
     "usingCachedData": true,
-    "hadErrors": false,
+    "hadErrors": true,
     "fetchMode": "cached",
     "warning": "Live fetching returned no fresh polls during the last run, so the tracker is showing the last cached snapshot plus verified seed records.",
     "totals": {
@@ -16,7 +16,7 @@
       "autoDiscovered": 0
     },
     "sourcesChecked": 15,
-    "articlesScanned": 13,
+    "articlesScanned": 5,
     "activeQueries": [
       "Tamil Nadu 2026 assembly election opinion poll",
       "Tamil Nadu 2026 election survey DMK AIADMK TVK",
@@ -25,7 +25,38 @@
       "Tamil Nadu 2026 Parawheel survey",
       "Tamil Nadu 2026 opinion poll local channel"
     ],
-    "sourceFailures": []
+    "sourceFailures": [
+      {
+        "query": "Tamil Nadu 2026 poll BJP alliance AIADMK TVK",
+        "feed": "google-news",
+        "message": "Request failed with status 429"
+      },
+      {
+        "query": "Tamil Nadu 2026 Vote Vibe survey",
+        "feed": "google-news",
+        "message": "Request failed with status 429"
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdkNONlp3Tk9TLU5jQ3FjTlQwOWdzMjVvRUFlV2dOUzd1S3A4eXFvU3owbEsxX3VpblR5UFRVRU0yNzdTaEU1aDVJbWJOUHZ6Rl9FMFF0X2JOeDR0SlF0OXBHQWlFOTh4TWRrVjRVUTJOQzBIakxWa2MwNG05cHRmTmhlRGlOM29RcFJQWktFbDlIY0w2SWpBSnAxNTVRUHBUZ29zOFRZRkJMM3pUbHh1bjJ3QURNQ3pORjZlT3d6eUNRb21STU5SOTdrODBuUdIB0wFBVV95cUxNemxwemZ3SGl0MW8yWUlGZ2NIUnFBS3hsaVc1NlYtblFES3JpbXJjbnRnQTJ4T2g5ckpQdFd5OGZYUjhpUnBVWDJONGYwRkxFWVo2aXBKTE83WkQwVFNNbWRkcVFvS0ZEZXhUY2JtbEJkTHZTUTVjQVdMRFY1cTRWSUxTT1ZQbWN3RWwxWjg1WjdRYUt2LTVMeXluWEZhN21oSGowazhkQVA3b3RUaHpyNDQwY2g3NkdjVVh1bGNuS09UNDhtSWlHQUN1dkc3VFk3THdB?oc=5",
+        "title": "Parawheel Survey Predicts TVK as Third Major Force in Tamil Nadu Politics, after DMK and AIADMK - TheWire.in",
+        "message": "Request failed with status 429"
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUVieGtxSW1tb1p2VG84QXcyVktwXzM4OG1HQ285VXhZOHhubGk3ZG8yOFpGYVllakFQZVc3Z3p0TjNhU2hjaXVxU2ppNlowTzgxTy1PNG52YUUzb1ZJUjNuV0FsVlJ2cjIydmFySHYyRjU2ck9OR05CaDc1MkVnWTdZMVRPWEhEOElLZGdnQXVHMHpxd09JTHRqOFNCQTlpOWJ0eHFuWdIBrwFBVV95cUxOODlteVpaSEpDdklFZ0tJcmU4QzMwb0M0Uk5ONjZvZlRETUhkT2UzRFc0TkhqOXNrb1BBSkZ4dzlfOWR3MGZaUGtHWlZOazZ4bWhnck9ScWRIWHdibUhnd3VzT3ZpTmdUT0lWQTNyUkluX0FNdXYzd2MwUzBWLXN6a2h5WGRlczJPdWJFbmttYWttWXVCdklQMV95dml6UnF5Y3RzWFVjZ1ZSSm90NG1Z?oc=5",
+        "title": "Vijay To Be Tamil Nadu's Hero, NDA Sweep In Assam: Axis My India Exit Poll - NDTV",
+        "message": "Request failed with status 429"
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGgteTBDcXVPVmROeVgwdktxdm1UdkNiYWM0NzhBZlJubkFHYmdLMHc1R05YNDQ5bU82eUV2Q3RvNng5emVyZU1CMkJRaFc4ZmJsRDA3bTBNcDFVaUdMNGR6MlczMXVkTVUzazhfS1d3YTVwajFOempYeVNTdVZmWU95ZnViVDhZcmY1emJwNDBpMXZIazR5QkkyMW43dm1RcWY0WFRUOGNTTmRFWFZoT09pejFMZXJaeGo00gHAAUFVX3lxTFBpWk9fY0tsdGhySXRZQm5TV3h1RllIVEhDOGRXNjlJU0xqc0VIaGJlemhMcDJUY0VIQ1IwV3BGejBNN0N0WFVSdkxUZVc3a1lON2hEa19jSTJnN1FQVHdUdlQwX2FWMVcyLVoyOVkxcmJwNGQ5Qzdmc0M3WnpaVXhzWml1UEx5SUxKcGN6dFkzT1NkTlZRQW52eThVOWhIN183czUyTzZQVnB5NHBwNk5PY0ptZWlHalNfVGg2TDBMUg?oc=5",
+        "title": "Tamil Nadu Polls: DMK Vs AIADMK, What To Expect? What Do Opinion Polls Say? Will Vijay Play A Role? - News18",
+        "message": "Request failed with status 429"
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTEVuZXpxRkZEeG8wQ0tFNkZhLVExMmdJaGMxSmdCRF9CVXpYb2lrN0Q2eGhqejZmQm1ucGVBUmlWTEx4bFRVdFROeTJGeHBGTUFsVjZXeE92ck4xVTBVOU5oV1FmQzRBTXl0dkxMZkRlUEVvcG5BRHhCTXVQVGVkYjdGOGNYX25sd3lWVEg3eGs2RTN6ZngwbDN0U3gxRU43RFFEb0hlcTZITDl6TllWc19kRWN6VzVLbXUyX2M2ajdCc2RWMG10MWtRVTBtdkdEWVNn?oc=5",
+        "title": "Tamil Nadu Elections 2026: A Look Back At 2021 Opinion Polls Vs Exit Polls Vs Actual Results - Oneindia",
+        "message": "Request failed with status 429"
+      }
+    ]
   },
   "polls": [
     {
