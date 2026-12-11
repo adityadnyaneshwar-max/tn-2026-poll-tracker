@@ -1,11 +1,11 @@
 {
   "metadata": {
     "tracker": "Tamil Nadu 2026 Assembly Poll Tracker",
-    "generatedAt": "2026-12-11T01:20:09.349Z",
-    "lastAttemptAt": "2026-12-11T01:20:09.349Z",
+    "generatedAt": "2026-12-11T17:53:46.809Z",
+    "lastAttemptAt": "2026-12-11T17:53:46.809Z",
     "lastSuccessfulUpdate": "2026-09-26T04:30:26.417Z",
     "usingCachedData": true,
-    "hadErrors": true,
+    "hadErrors": false,
     "fetchMode": "cached",
     "warning": "Live fetching returned no fresh polls during the last run, so the tracker is showing the last cached snapshot plus verified seed records.",
     "totals": {
@@ -25,13 +25,7 @@
       "Tamil Nadu 2026 Parawheel survey",
       "Tamil Nadu 2026 opinion poll local channel"
     ],
-    "sourceFailures": [
-      {
-        "query": "Tamil Nadu 2026 poll BJP alliance AIADMK TVK",
-        "feed": "google-news",
-        "message": "Request failed with status 429"
-      }
-    ]
+    "sourceFailures": []
   },
   "polls": [
     {
