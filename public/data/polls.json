@@ -1,11 +1,11 @@
 {
   "metadata": {
     "tracker": "Tamil Nadu 2026 Assembly Poll Tracker",
-    "generatedAt": "2026-12-24T08:33:41.798Z",
-    "lastAttemptAt": "2026-12-24T08:33:41.798Z",
+    "generatedAt": "2026-12-24T17:07:21.942Z",
+    "lastAttemptAt": "2026-12-24T17:07:21.942Z",
     "lastSuccessfulUpdate": "2026-09-26T04:30:26.417Z",
     "usingCachedData": true,
-    "hadErrors": true,
+    "hadErrors": false,
     "fetchMode": "cached",
     "warning": "Live fetching returned no fresh polls during the last run, so the tracker is showing the last cached snapshot plus verified seed records.",
     "totals": {
@@ -25,13 +25,7 @@
       "Tamil Nadu 2026 Parawheel survey",
       "Tamil Nadu 2026 opinion poll local channel"
     ],
-    "sourceFailures": [
-      {
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY0xHSEtIRTBUaHpPZmF6b25HQ2N0RThiOUctMFJLQVR0TzFLRlN0YUt2Wk41Q3hNSWhhNHkyOFVCZ0MtVTJMWkctMkpjcXlkSmV2N3VVeGhqNk5pRERSUDF3bUtwSktVbDM2RkVXZGpvQWlQeTFkckxxSXU2RWRyQ0lfOFpSdmEwNUZWUnJDQUhQMUlrNjdzX1p5NkE1VTBFcUlneXBwRFY4VFdsVG1jbjlNQ2N1b2YtR1hUUTY5NUZ0cWUtOVc1MHZmejUxRDliY045MmRBckV2QmhM?oc=5",
-        "title": "Tamil Nadu Elections Survey: Not DMK or AIADMK, TN Heads For Hung Assembly, Claims Vote Vibe Exit Poll - Oneindia",
-        "message": "Request failed with status 429"
-      }
-    ]
+    "sourceFailures": []
   },
   "polls": [
     {
