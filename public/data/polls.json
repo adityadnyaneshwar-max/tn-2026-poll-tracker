@@ -1,11 +1,11 @@
 {
   "metadata": {
     "tracker": "Tamil Nadu 2026 Assembly Poll Tracker",
-    "generatedAt": "2027-01-01T12:24:55.495Z",
-    "lastAttemptAt": "2027-01-01T12:24:55.495Z",
+    "generatedAt": "2027-01-01T21:13:09.560Z",
+    "lastAttemptAt": "2027-01-01T21:13:09.560Z",
     "lastSuccessfulUpdate": "2026-09-26T04:30:26.417Z",
     "usingCachedData": true,
-    "hadErrors": false,
+    "hadErrors": true,
     "fetchMode": "cached",
     "warning": "Live fetching returned no fresh polls during the last run, so the tracker is showing the last cached snapshot plus verified seed records.",
     "totals": {
@@ -25,7 +25,13 @@
       "Tamil Nadu 2026 Parawheel survey",
       "Tamil Nadu 2026 opinion poll local channel"
     ],
-    "sourceFailures": []
+    "sourceFailures": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGgteTBDcXVPVmROeVgwdktxdm1UdkNiYWM0NzhBZlJubkFHYmdLMHc1R05YNDQ5bU82eUV2Q3RvNng5emVyZU1CMkJRaFc4ZmJsRDA3bTBNcDFVaUdMNGR6MlczMXVkTVUzazhfS1d3YTVwajFOempYeVNTdVZmWU95ZnViVDhZcmY1emJwNDBpMXZIazR5QkkyMW43dm1RcWY0WFRUOGNTTmRFWFZoT09pejFMZXJaeGo00gHAAUFVX3lxTFBpWk9fY0tsdGhySXRZQm5TV3h1RllIVEhDOGRXNjlJU0xqc0VIaGJlemhMcDJUY0VIQ1IwV3BGejBNN0N0WFVSdkxUZVc3a1lON2hEa19jSTJnN1FQVHdUdlQwX2FWMVcyLVoyOVkxcmJwNGQ5Qzdmc0M3WnpaVXhzWml1UEx5SUxKcGN6dFkzT1NkTlZRQW52eThVOWhIN183czUyTzZQVnB5NHBwNk5PY0ptZWlHalNfVGg2TDBMUg?oc=5",
+        "title": "Tamil Nadu Polls: DMK Vs AIADMK, What To Expect? What Do Opinion Polls Say? Will Vijay Play A Role? - News18",
+        "message": "Request failed with status 429"
+      }
+    ]
   },
   "polls": [
     {
